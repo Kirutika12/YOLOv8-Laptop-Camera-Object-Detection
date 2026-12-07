@@ -177,28 +177,7 @@ capture_and_detect("scene2")
 ```
 capture_and_detect("scene3")
 ```
-### Display all saved detected images
-```
-scene_names = ["scene1", "scene2", "scene3"]
 
-for scene_name in scene_names:
-
-    image_path = f"detected_images/{scene_name}_detected.jpg"
-
-    if os.path.exists(image_path):
-
-        image = cv2.imread(image_path)
-        image_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
-
-        plt.figure(figsize=(10, 7))
-        plt.imshow(image_rgb)
-        plt.title(f"Final Detection Output - {scene_name}")
-        plt.axis("off")
-        plt.show()
-
-    else:
-        print(f"Output image not found for {scene_name}")
-```
 ## Output:
 ### Scene 1:
 <img width="1037" height="840" alt="image" src="https://github.com/user-attachments/assets/815b712a-1eb5-4d0f-99ff-5a397eebb530" />
