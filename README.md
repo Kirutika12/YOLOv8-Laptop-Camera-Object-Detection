@@ -212,3 +212,5 @@ for scene_name in scene_names:
 <img width="935" height="837" alt="image" src="https://github.com/user-attachments/assets/36abcba3-0bd0-41e2-9b3e-57b54ddbe7a0" />
 <img width="995" height="807" alt="image" src="https://github.com/user-attachments/assets/9403b5a0-b3d7-4ad1-a5c5-20fd0cbe1dee" />
 
+## Result:
+The laptop camera was successfully accessed using OpenCV, and an image was captured after 5 seconds. The captured image was then processed using the YOLOv8 object detection model. YOLOv8 successfully detected the object present in the image and displayed it with a bounding box and label. Thus, the experiment successfully demonstrated object detection using a laptop camera and YOLOv8.
